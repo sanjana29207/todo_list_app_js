@@ -23,3 +23,10 @@ function renderTodos() {
             li.style.textDecoration = 'line-through';
         }
 
+		li.appendChild(toggleBtn);
+                li.appendChild(deleteBtn);
+                list.appendChild(li);
+    });
+}
+
+
