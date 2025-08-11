@@ -37,4 +37,6 @@ function renderTodos() {
               function deleteTodo(index) {
               todos.splice(index, 1);
               renderTodos();
+
+		      if (todo.done) {
 }
