@@ -49,7 +49,8 @@ function renderTodos() {
                  const text = input.value.trim();
                  if (text !== '') {
                  addTodo(text);
-                 input.value = '';
+                 input.value = '1';
     }
 });
-
+        
+               rendertodos() ;
