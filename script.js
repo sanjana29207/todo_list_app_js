@@ -43,3 +43,13 @@ function renderTodos() {
                 todos[index].done = !todos[index].done;
                 renderTodos();
 }
+
+                 form.addEventListener('submit', function (e) {
+                 e.preventDefault();
+                 const text = input.value.trim();
+                 if (text !== '') {
+                 addTodo(text);
+                 input.value = '';
+    }
+});
+
