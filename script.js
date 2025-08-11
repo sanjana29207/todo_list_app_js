@@ -61,3 +61,5 @@ function renderTodos() {
                     delete_task
 
                        form event();
+
+                                if (todo.not done) {
