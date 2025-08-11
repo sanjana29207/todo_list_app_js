@@ -38,3 +38,8 @@ function renderTodos() {
               todos.splice(index, 1);
               renderTodos();
 }
+
+                function toggleDone(index) {
+                todos[index].done = !todos[index].done;
+                renderTodos();
+}
