@@ -29,4 +29,9 @@ function renderTodos() {
     });
 }
 
+                function addTodo(text) {
+                todos.push({ text, done: false });
+                renderTodos();
+}
+
 
