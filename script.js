@@ -54,3 +54,6 @@ function renderTodos() {
 });
         
                rendertodos() ;
+
+                    function() ;
+              delete_task
