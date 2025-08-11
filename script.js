@@ -56,4 +56,6 @@ function renderTodos() {
                rendertodos() ;
 
                     function() ;
-              delete_task
+                    delete_task
+
+                       form event();
