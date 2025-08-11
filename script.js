@@ -19,3 +19,7 @@ function renderTodos() {
         toggleBtn.textContent = todo.done ? 'Undo' : 'Done';
         toggleBtn.onclick = () => toggleDone(index);
 
+		if (todo.done) {
+            li.style.textDecoration = 'line-through';
+        }
+
