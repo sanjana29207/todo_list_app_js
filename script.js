@@ -7,3 +7,7 @@ let todos = [];
 // Render the todo list
 function renderTodos() {
     list.innerHTML = '';
+	todos.forEach((todo, index) => {
+        const li = document.createElement('li');
+        li.textContent = todo.text;
+
