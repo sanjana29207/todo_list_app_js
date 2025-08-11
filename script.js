@@ -11,7 +11,11 @@ function renderTodos() {
         const li = document.createElement('li');
         li.textContent = todo.text;
 
- const deleteBtn = document.createElement('button');
+        const deleteBtn = document.createElement('button');
         deleteBtn.textContent = 'Delete';
         deleteBtn.onclick = () => deleteTodo(index);
+
+        const toggleBtn = document.createElement('button');
+        toggleBtn.textContent = todo.done ? 'Undo' : 'Done';
+        toggleBtn.onclick = () => toggleDone(index);
 
